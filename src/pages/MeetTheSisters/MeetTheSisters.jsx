@@ -1,8 +1,8 @@
 import React from 'react';
 import './MeetTheSisters.css';
 
-// Banner background — swap for a dedicated group photo when available.
-import heroImage from '../../assets/Sisters/sigma.png';
+// Banner background: chapter group photo.
+import heroImage from '../../assets/Sisters/meet-the-sisters-banner.jpg';
 
 // Listed alphabetically by first name, from the Fall 2026 Status Form.
 // Photos load automatically: save a sister's photo as src/assets/MeetTheSisters/<first-last>.jpg
@@ -19,7 +19,6 @@ const sisters = [
   { name: 'Anna Tran', major: 'Bioengineering', pledgeClass: 'Omicron', linkedin: 'https://www.linkedin.com/in/annavtran05/' },
   { name: 'Annabelle Dorman', major: 'Cognitive Science, Psychology', pledgeClass: 'Tau', linkedin: 'https://www.linkedin.com/in/annabelle-dorman-863549374/' },
   { name: 'Anya Gupta', major: 'MCB', pledgeClass: 'Tau' },
-  { name: 'Bella Langmo', major: 'Microbial Biology', pledgeClass: 'Sigma' },
   { name: 'Bhavya Anand', major: 'IEOR, Data Science', pledgeClass: 'Pi', linkedin: 'https://www.linkedin.com/in/bhavyakanand/' },
   { name: 'Brianna Williams', major: 'Civil Engineering', pledgeClass: 'Pi', linkedin: 'https://www.linkedin.com/in/brianna-williams-0260b4316/' },
   { name: 'Brinda Garg', major: 'Materials Science and Engineering, DS minor', pledgeClass: 'Omicron', linkedin: 'https://www.linkedin.com/in/brinda-garg/' },

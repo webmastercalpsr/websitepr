@@ -16,9 +16,11 @@ import zeta from '../../assets/Sisters/zeta.png';
 import epsilon from '../../assets/Sisters/epsilon.png';
 import delta from '../../assets/Sisters/delta.png';
 import sigma from '../../assets/Sisters/sigma.png';
+import tau from '../../assets/Sisters/tau.jpg';
 
 const MeetTheClasses = () => {
   const sisters = [
+    { img: tau, name: 'Tau (Fall 2026)' },
     { img: sigma, name: 'Sigma (Spring 2026)' },
     { img: rho, name: 'Rho (Fall 2025)' },
     { img: pi, name: 'Pi (Fall 2024)' },
