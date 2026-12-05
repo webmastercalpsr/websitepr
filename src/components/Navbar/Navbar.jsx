@@ -47,6 +47,7 @@ const Navbar = () => {
             <Dropdown
               items={[
                 { label: 'Meet the Sisters', href: '/meet-the-sisters' },
+                { label: 'Meet the Classes', href: '/meet-the-classes' },
                 //{ label: 'Executive Board', href: '/executive-board' },
               ]}
             />

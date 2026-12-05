@@ -1,5 +1,5 @@
 import React from 'react';
-import './MeetTheSisters.css';
+import './MeetTheClasses.css';
 
 import rho from '../../assets/Sisters/rho.png';
 import pi from '../../assets/Sisters/pi.png';
@@ -17,7 +17,7 @@ import epsilon from '../../assets/Sisters/epsilon.png';
 import delta from '../../assets/Sisters/delta.png';
 import sigma from '../../assets/Sisters/sigma.png';
 
-const MeetTheSisters = () => {
+const MeetTheClasses = () => {
   const sisters = [
     { img: sigma, name: 'Sigma (Spring 2026)' },
     { img: rho, name: 'Rho (Fall 2025)' },
@@ -37,8 +37,8 @@ const MeetTheSisters = () => {
   ];
 
   return (
-    <div className="meet-the-sisters-container">
-      <h1 className="meet-the-sisters-header">Meet the Sisters</h1>
+    <div className="meet-the-classes-container">
+      <h1 className="meet-the-classes-header">Meet the Classes</h1>
       <div className="sisters-grid">
         {sisters.map((sister, index) => (
           <div key={index} className="sister-item">
@@ -51,4 +51,4 @@ const MeetTheSisters = () => {
   );
 };
 
-export default MeetTheSisters;
+export default MeetTheClasses;

@@ -10,7 +10,8 @@ import Fall2026 from './pages/Fall2026/Fall2026';
 import AcceptedMajors from './pages/AcceptedMajors/AcceptedMajors';
 import Involvement from './pages/Involvement/Involvement';
 import FAQs from './pages/FAQs/FAQs';
-import MeettheSisters from './pages/MeetTheSisters/MeetTheSisters';
+import MeetTheClasses from './pages/MeetTheClasses/MeetTheClasses';
+import MeetTheSisters from './pages/MeetTheSisters/MeetTheSisters';
 import ExecutiveBoard from './pages/ExecutiveBoard/ExecutiveBoard';
 import LighttheNight from './pages/LightTheNight/LightTheNight';
 import BerkeleyProject from './pages/BerkeleyProject/BerkeleyProject';
@@ -34,7 +35,8 @@ const App = () => {
         <Route path="/accepted-majors" element={<AcceptedMajors />} />
         <Route path="/involvement" element={<Involvement />} />
         <Route path="/faqs" element={<FAQs />}/>
-        <Route path="/meet-the-sisters" element={<MeettheSisters />}/>
+        <Route path="/meet-the-classes" element={<MeetTheClasses />}/>
+        <Route path="/meet-the-sisters" element={<MeetTheSisters />}/>
         <Route path="/executive-board" element={<ExecutiveBoard />}/>
         <Route path="/light-the-night" element={<LighttheNight />}/>
         <Route path="/berkeley-project" element={<BerkeleyProject />}/>

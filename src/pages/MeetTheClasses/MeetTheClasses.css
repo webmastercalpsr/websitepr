@@ -1,11 +1,11 @@
-.meet-the-sisters-container {
+.meet-the-classes-container {
   padding: 20px;
   text-align: center;
   margin-left: 200px;
   margin-right: 200px;
 }
 
-.meet-the-sisters-header {
+.meet-the-classes-header {
   color: #8F2446;
   margin-bottom: 30px;
 }
@@ -44,13 +44,13 @@
     max-width: 150px; 
   }
 
-  .meet-the-sisters-container {
+  .meet-the-classes-container {
     margin-left: 5px; 
     margin-right: 5px;
     text-align: center;
   }
 
-  .meet-the-sisters-header {
+  .meet-the-classes-header {
     font-size: 1.2rem; 
     text-align: center;
   }
